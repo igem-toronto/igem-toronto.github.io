@@ -180,7 +180,7 @@ The competition record was transcribed from a dataset built in August 2026 from
 iGEM's team API cross-checked against every surviving Toronto wiki:
 
 ```
-~/2nd_Brain/Knowledge/PetaScale/iGEM-alumni/
+~/2nd_Brain/Knowledge/PetaBite/iGEM-alumni/
 ├── README.md                     ← provenance, known gaps, how to rebuild it
 ├── toronto-igem-teams.csv        ← 21 rows, one per season (the source for history.json)
 ├── toronto-igem-people.csv       ← 640 person-years, including names and roles

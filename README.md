@@ -2,8 +2,7 @@
 
 The chapter website for iGEM Toronto, built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com).
 
-<!-- TODO (human): paste the live Vercel URL here once the project is deployed. -->
-**Live site:** _not deployed yet — see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)_
+**Live site:** https://igem.skule.ca (GitHub Pages, deployed on every push to `main`)
 
 > Rebuilt in 2026 from the previous Flask/Jinja site (which was adapted from the iGEM Toronto 2023 wiki).
 

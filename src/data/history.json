@@ -6,7 +6,7 @@
     "seasonsCompeted": 20,
     "memberYears": 632,
     "alumni": 485,
-    "gold": 6,
+    "gold": 7,
     "silver": 3,
     "bronze": 4
   },
@@ -23,16 +23,23 @@
       "nickname": "PetaBite",
       "project": "PetaBite \u2014 room-temperature PET-degrading enzymes mined from the Logan petabase index",
       "track": "Bioremediation",
-      "section": null,
+      "section": "overgrad",
       "teamSize": 66,
-      "status": "inProgress",
-      "medal": null,
-      "awards": [],
+      "status": "competed",
+      "medal": "Gold",
+      "awards": [
+        "Best Model — winner",
+        "Top 10 — Overgraduate",
+        "Best Bioremediation Project — nominee",
+        "Best Hardware — nominee",
+        "Best Entrepreneurship — nominee",
+        "Best Wiki — nominee"
+      ],
       "wikiUrl": "https://2026.igem.wiki/toronto/",
       "teamsUrl": "https://teams.igem.org/6187",
       "blurb": "Searching the Logan petabase index for PET-degrading enzymes that work at room temperature: a 307-million-sequence catalogue, two new high-throughput assays and an open-source bioreactor.",
-      "story": "PetaBite reversed the usual order of enzyme engineering: discover first, optimise second. Dry Lab searched the Logan index, an assembly of 27.3 million public sequencing datasets, and built PETadex, a catalogue of 307 million putative plastic-degrading enzyme sequences, then trained a protein language model on it to rank candidates and designed a 2,116-variant synthesis library. Wet Lab built two copper-release assays in E. coli, a fluorescent biosensor and an antibiotic selection, so PET degradation can be read out at scale, and Hardware built an open-source Arduino bioreactor for about $204 per unit. Human Practices spoke with roughly 70 stakeholders across four continents and co-organised the University of Toronto Microplastics Conference, while the venture team placed top three in six competitions. With 66 members it is the second-largest team the chapter has fielded.",
-      "note": "Current season. The wiki is complete; the team presents at the Grand Jamboree in Paris, 13 to 16 November 2026.",
+      "story": "PetaBite reversed the usual order of enzyme engineering: discover first, optimise second. Dry Lab searched the Logan index, an assembly of 27.3 million public sequencing datasets, and built PETadex, a catalogue of 307 million putative plastic-degrading enzyme sequences, then trained a protein language model on it to rank candidates and designed a 2,116-variant synthesis library. Wet Lab built two copper-release assays in E. coli, a fluorescent biosensor and an antibiotic selection, so PET degradation can be read out at scale, and Hardware built an open-source Arduino bioreactor for about $204 per unit. Human Practices spoke with roughly 70 stakeholders across four continents and co-organised the University of Toronto Microplastics Conference, while the venture team placed top three in six competitions. With 66 members it is the second-largest team the chapter has fielded. At the Grand Jamboree in Paris the project won a Gold Medal and Best Model, placed in the overgraduate Top 10 for the third year running, and was nominated for Best Bioremediation Project, Best Hardware, Best Entrepreneurship and Best Wiki.",
+      "note": null,
       "videos": [
         {
           "role": "promo",

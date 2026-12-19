@@ -52,9 +52,9 @@ The People page opens with a photograph from the gallery, set in [`src/pages/peo
 
 ## 3. Sponsors
 
-The Sponsors page lists the 2026 sponsors in three groups (University of Toronto units, industry partners, community sponsors), mirrored from the wiki's `src/data/sponsors.js`. Each entry in [`src/pages/sponsors.astro`](../src/pages/sponsors.astro) has a `name`, an `href`, and a `logo` URL on the iGEM CDN (`https://static.igem.wiki/teams/6187/wiki/sponsor-logos/`). A sponsor with `logo: null` renders its name instead.
+The Sponsors page lists the 2026 sponsors in four groups (University of Toronto units, research institutes, industry partners, community sponsors). Seventeen are mirrored from the wiki's `src/data/sponsors.js`, and five came from the Jamboree sponsor slide, with logos in `public/images/sponsors/`. Each entry in [`src/pages/sponsors.astro`](../src/pages/sponsors.astro) has a `name`, an `href`, and a `logo` URL on the iGEM CDN (`https://static.igem.wiki/teams/6187/wiki/sponsor-logos/`). A sponsor with `logo: null` renders its name instead.
 
-To add a sponsor, upload the logo via [uploads.igem.org](https://uploads.igem.org) (or put it in `public/images/sponsors/`) and add an object to the right group. Update the number in the page's lede ("Seventeen ... sponsors") when the count changes.
+To add a sponsor, upload the logo via [uploads.igem.org](https://uploads.igem.org) (or put it in `public/images/sponsors/`) and add an object to the right group. Update the number in the page's lede ("Twenty-two ... sponsors") and in the Venture `season` line in `src/pages/divisions.astro` when the count changes.
 
 ## 4. Competition history and photographs
 
